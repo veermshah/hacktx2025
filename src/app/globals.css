@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+    :root {
+        --color-magenta-50: #fdf4ff;
+        --color-magenta-100: #fae8ff;
+        --color-magenta-200: #f5d0fe;
+        --color-magenta-300: #f0abfc;
+        --color-magenta-400: #e879f9;
+        --color-magenta-500: #d946ef;
+        --color-magenta-600: #c026d3;
+        --color-magenta-700: #a21caf;
+        --color-magenta-800: #86198f;
+        --color-magenta-900: #701a75;
+    }
+
+    @font-face {
+        font-family: "Ankh Sanctuary";
+        src: url("/fonts/AnkhSanctuary-PVK0B.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "Bemirs";
+        src: url("/fonts/BemirsDemoVersionRegular-L360Z.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "Godber";
+        src: url("/fonts/Godber-e9Pvg.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "Molgan";
+        src: url("/fonts/MolganRegular-YqWj2.otf") format("opentype");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+
+    @font-face {
+        font-family: "Normiyola";
+        src: url("/fonts/NormiyolaRegular-aYO3x.otf") format("opentype");
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+    }
+}
+
+@layer utilities {
+    .font-ankh {
+        font-family: "Ankh Sanctuary", serif;
+    }
+
+    .font-bemirs {
+        font-family: "Bemirs", sans-serif;
+    }
+
+    .font-godber {
+        font-family: "Godber", serif;
+    }
+
+    .font-molgan {
+        font-family: "Molgan", sans-serif;
+    }
+
+    .font-normiyola {
+        font-family: "Normiyola", sans-serif;
+    }
+}
+
+@keyframes wiggle {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2px);
+    }
+}
+
+.wiggle-text:hover .letter-wave {
+    animation: wiggle 0.5s ease-in-out infinite;
+}
