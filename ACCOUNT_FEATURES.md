@@ -186,11 +186,11 @@ Display in table
 
 ## Environment Variables Required
 
-Already configured in `.env.local`:
+Set these in `.env.local`:
 
 ```bash
-ALPACA_API_KEY=PK4GPMBNGCZBYTFOIUF4RVFRQK
-ALPACA_SECRET_KEY=9xz6NkBdqe5PX3BkdDYDGCmcqZJmzjGLXkyWRo6uDQ8a
+ALPACA_API_KEY=your_alpaca_api_key
+ALPACA_SECRET_KEY=your_alpaca_secret_key
 ALPACA_PAPER=true
 ALPACA_BASE_URL=https://paper-api.alpaca.markets
 ```

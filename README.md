@@ -29,16 +29,16 @@ npm install
 
 ### 2. Environment Variables
 
-Your `.env.local` file is already configured with:
+Create `.env.local` with your Supabase project's values:
 
 ```env
-NEXT_PUBLIC_SUPABASE_URL=https://jtzoprtqyihyqybqkakx.supabase.co
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 ```
 
 ### 3. Set Up Database
 
-1. Go to your [Supabase SQL Editor](https://jtzoprtqyihyqybqkakx.supabase.co)
+1. Open the SQL Editor in your Supabase dashboard
 2. Run the SQL in `supabase-schema.sql`
 
 This creates the `rules` table with proper RLS policies.
