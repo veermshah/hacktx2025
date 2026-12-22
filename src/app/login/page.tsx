@@ -56,7 +56,7 @@ export default function LoginPage() {
     return (
         <div className="min-h-screen flex">
             {/* Left Half - Character */}
-            <div className="w-1/2 relative">
+            <div className="hidden md:block w-1/2 relative">
                 <LoginCharacter
                     isTypingEmail={isTypingEmail}
                     isTypingPassword={isTypingPassword}
@@ -64,7 +64,7 @@ export default function LoginPage() {
             </div>
 
             {/* Right Half - Login Form */}
-            <div className="w-1/2 flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 p-8">
+            <div className="w-full md:w-1/2 flex items-center justify-center bg-gradient-to-br from-gray-50 to-gray-100 p-8">
                 <div className="w-full max-w-md">
                     <h1 className="text-4xl font-bold text-center mb-8 text-gray-800">
                         Login to Tuner

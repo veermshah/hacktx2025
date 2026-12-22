@@ -1,5 +1,9 @@
 # 🎵 Tuner - Natural Language Trading & Backtesting Platform
 
+[![Tuner demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 22-second demo](media/demo.mp4)
+
 A powerful trading platform that allows you to create, test, and manage trading rules using natural language.
 
 ## 🚀 Tech Stack

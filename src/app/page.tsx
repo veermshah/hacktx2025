@@ -1,7 +1,6 @@
+import { redirect } from "next/navigation";
+
+// There is no separate landing page yet. Middleware sends signed-in users on to /dashboard.
 export default function Home() {
-    return (
-        <div className="flex">
-            <h1 className="text-black text-xl">Promptfolio</h1>
-        </div>
-    );
+    redirect("/login");
 }
