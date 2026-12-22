@@ -39,7 +39,7 @@ export default function Navbar() {
     };
 
     return (
-        <div className="flex mx-16 p-4 gap-4 items-center justify-between text-black text-4xl font-bold bg-transparent">
+        <div className="flex flex-wrap lg:mx-16 p-4 gap-x-4 items-center justify-between text-black text-3xl lg:text-4xl font-bold bg-transparent">
             <Link href={user ? "/dashboard" : "/"}>
                 <h1 className="font-ankh relative cursor-pointer px-4 py-2 group wiggle-text">
                     <span className="absolute inset-0 bg-pink-500 rounded-3xl scale-0 group-hover:scale-100 transition-transform duration-300 origin-center -z-10"></span>
@@ -48,7 +48,7 @@ export default function Navbar() {
                     </span>
                 </h1>
             </Link>
-            <div className="flex mx-36 gap-8 items-center text-2xl font-semibold">
+            <div className="order-last lg:order-none flex flex-wrap justify-center w-full lg:w-auto xl:mx-36 lg:gap-8 items-center text-base lg:text-2xl font-semibold">
                 <Link href="/create-rule">
                     <h1 className="relative cursor-pointer px-4 py-2 group wiggle-text">
                         <span className="absolute inset-0 bg-blue-500 rounded-3xl scale-0 group-hover:scale-100 transition-transform duration-300 origin-center -z-10"></span>
